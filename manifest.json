@@ -1,0 +1,15 @@
+{
+	"manifest_version": 3,
+	"name": "Link2Me",
+	"description": "Send the current tab's link to your saved destination with one click.",
+	"version": "1.0",
+	"permissions": ["activeTab", "storage", "scripting"],
+	"action": {
+		"default_popup": "popup.html",
+		"default_icon": {
+			"16": "icon16.png",
+			"48": "icon48.png",
+			"128": "icon128.png"
+		}
+	}
+}
